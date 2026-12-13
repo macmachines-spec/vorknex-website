@@ -23,11 +23,12 @@
   --sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --gutter:max(20px, env(safe-area-inset-left, 0px));
   --gutter-r:max(20px, env(safe-area-inset-right, 0px));
-  color-scheme:light;
+  color-scheme:only light;
 }
 *,*::before,*::after{box-sizing:border-box}
 /* One look on every device: ivory page, black text. Never follow a dark theme. */
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--ivory)!important;color-scheme:light only}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--ivory)!important;color-scheme:only light}
+:root{color-scheme:only light}
 html body,body{background:var(--ivory)!important;color:var(--ink)!important}
 main{display:block;background:var(--ivory)}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
